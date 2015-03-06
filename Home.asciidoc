@@ -36,7 +36,7 @@ cd $WORK_DIR
 release_furnace $1 $2 git@github.com:forge/furnace.git furnace
 release_furnace $1 $2 git@github.com:forge/furnace-simple.git furnace-simple
 release_furnace $1 $2 git@github.com:forge/furnace-cdi.git furnace-cdi
-xdg-open https://repository.jboss.org/nexus/index.html
+open https://repository.jboss.org/nexus/index.html
 echo "Cleaning up temp directory $WORK_DIR"
 rm -rf $WORK_DIR
 ----
